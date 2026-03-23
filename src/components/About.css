@@ -1,0 +1,136 @@
+.about {
+    padding: var(--spacing-xl) 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-grid-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.info-card {
+    padding: 2.3rem;
+    height: fit-content;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.fact-item {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
+}
+
+.fact-item:last-child {
+    margin-bottom: 0;
+}
+
+.fact-item .icon {
+    width: 44px;
+    height: 44px;
+    background: rgba(56, 189, 248, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    flex-shrink: 0;
+}
+
+.fact-label {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.2rem;
+}
+
+.fact-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.interests-list {
+    list-style: none;
+    padding: 0;
+}
+
+.interests-list li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding: 1.1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.interests-list li:hover {
+    background: rgba(56, 189, 248, 0.05);
+    border-color: rgba(56, 189, 248, 0.3);
+    transform: translateX(8px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.content-card {
+    padding: 3rem;
+}
+
+.content-card h3 {
+    font-size: 1.9rem;
+    margin-bottom: 1.8rem;
+    font-weight: 800;
+}
+
+.content-card p {
+    margin-bottom: 1.6rem;
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.9;
+}
+
+.content-card p:last-child {
+    margin-bottom: 0;
+}
+
+.mt-6 {
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 992px) {
+    .about-grid-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-sidebar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .about-sidebar .mt-6 {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .content-card {
+        padding: 1.5rem;
+    }
+}
